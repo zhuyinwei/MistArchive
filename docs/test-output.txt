@@ -1,0 +1,226 @@
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 11
+OHOS_REPORT_STATUS: class=GameEngine
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_01_full_chain_reaches_dawn
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_01_full_chain_reaches_dawn
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_02_non_completing_action_keeps_event_open
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_02_non_completing_action_keeps_event_open
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_03_choice_changes_later_event_and_availability
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normal_03_choice_changes_later_event_and_availability
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_01_four_clues_can_judge_but_fog
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_01_four_clues_can_judge_but_fog
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_02_complete_clues_but_wrong_disposal_is_fog
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_02_complete_clues_but_wrong_disposal_is_fog
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_01_locked_event_cannot_resolve_or_mutate
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_01_locked_event_cannot_resolve_or_mutate
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_02_invalid_ids_and_repeat_choice_fail
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=exception_02_invalid_ids_and_repeat_choice_fail
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_03_invalid_final_option_rejected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=boundary_03_invalid_final_option_rejected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=state_01_stage_and_progress_follow_rules
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=state_01_stage_and_progress_follow_rules
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=save_01_codec_round_trip_and_corruption
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=save_01_codec_round_trip_and_corruption
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=data_01_story_scale_matches_design
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=11
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=data_01_story_scale_matches_design
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=GameEngine
+OHOS_REPORT_STATUS: suiteconsuming=31
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 11, Failure: 0, Error: 0, Pass: 11, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=31
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
