@@ -115,6 +115,7 @@ MistArchive/
 │  ├─ 软件需求说明书.md
 │  ├─ test-report.md
 │  ├─ test-output.txt
+│  ├─ video/                          完整流程运行录屏
 │  ├─ figures/                        架构图与业务流程图
 │  └─ screenshots/                    真实运行截图
 ├─ build-profile.json5
@@ -147,11 +148,17 @@ dawn ⇔ 线索 C01—C06 全部获得
 - 进程结束前（线索 6/6、线索比对阶段）：[07-before-restart.jpg](docs/screenshots/07-before-restart.jpg)
 - 结束进程并重新启动后的首页恢复入口：[08-restored-home.jpg](docs/screenshots/08-restored-home.jpg)
 
+## 运行演示录屏
+
+完整流程实机录屏（约 5 分 40 秒，无声；从干净首页开始，包含三场景探索、线索获取、时间线复盘、最终判断、结局 A「晨雾散去」及六条线索总览）：
+
+[mistarchive-demo.mp4](docs/video/mistarchive-demo.mp4)
+
 ## 开发与提交说明
 
 - 作者：朱殷韦（20230313133，23物联1，信息工程学院物联网工程）
 - 本项目为独立完成；如需补充小组信息，可在报告与 README 中另行添加。
-- 本仓库的地址、GitHub 账号与最终提交信息，请在推送到 GitHub 后补充到课程作业答案与报告对应表格中。
+- GitHub 账号：[zhuyinwei](https://github.com/zhuyinwei) ｜ 仓库地址：[zhuyinwei/MistArchive](https://github.com/zhuyinwei/MistArchive)
 - 截图均在 HarmonyOS 5.0.5(17) 手机模拟器上实际运行取得；测试结果由 `entry_test` 仪器测试输出整理。
 
 ## License
