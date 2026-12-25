@@ -51,6 +51,10 @@
 
 对应截图：`docs/screenshots/07-before-restart.jpg` 与 `docs/screenshots/08-restored-home.jpg`。
 
+## 4.1 分支路线复核
+
+另从新档开始，按「E03 直接调取监控 → E04 向顾师傅道歉 → 打开工具柜 → 图书馆查看借阅登记 → 暗房取照片 → 天台对话 → E12 时间线复盘」的真实操作路线推进，只取得 C01、C02、C04、C05 四条线索；提交「苏禾 / 揭露复刻品真相 / 公开全部证据」后页面实际进入结局 B「雾锁钟楼」，证据回收显示 4/6。修复后的 E04 分支截图见 `docs/screenshots/12-e04-after-apology.jpg`，结局 B 截图见 `docs/screenshots/11-ending-fog.jpg`。
+
 ## 5. 限制与说明
 
 - 仪器测试集中在纯规则引擎和存档编解码，UI 交互通过模拟器实际点击验证；

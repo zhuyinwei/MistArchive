@@ -142,6 +142,8 @@ dawn ⇔ 线索 C01—C06 全部获得
 - 六条线索的证据完整度视图：[04-clue-board.jpg](docs/screenshots/04-clue-board.jpg)
 - 最终判断与证据链完整状态：[05-final-judgment.jpg](docs/screenshots/05-final-judgment.jpg)
 - 结局 A「晨雾散去」：[06-ending-dawn.jpg](docs/screenshots/06-ending-dawn.jpg)
+- 结局 B「雾锁钟楼」（4/6 条线索的真实分支）：[11-ending-fog.jpg](docs/screenshots/11-ending-fog.jpg)
+- E03 直接调监控后，E04 通过道歉补救并继续调查：[12-e04-after-apology.jpg](docs/screenshots/12-e04-after-apology.jpg)
 - 进程结束前（线索 6/6、线索比对阶段）：[07-before-restart.jpg](docs/screenshots/07-before-restart.jpg)
 - 结束进程并重新启动后的首页恢复入口：[08-restored-home.jpg](docs/screenshots/08-restored-home.jpg)
 
